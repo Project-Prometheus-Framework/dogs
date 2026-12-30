@@ -1,0 +1,22 @@
+[
+  {
+    "name": "read_attachment",
+    "description": "Only output this tool when ATTACHMENTS is NOT None. Never output this tool when ATTACHMENTS is None."
+  },
+  {
+    "name": "register_db",
+    "description": "Only output this tool when asked to register, index, or save a document into the knowledge base or template library."
+  },
+  {
+    "name": "retrieve_db",
+    "description": "Output this tool when asked to answer questions from the knowledge base, look up a previously saved document (especially when ATTACHMENTS is None), or rewrite using a saved template."
+  },
+  {
+    "name": "summarize",
+    "description": "Only output this tool when asked to summarize."
+  },
+  {
+    "name": "create_attachment",
+    "description": "Only output this tool when asked to create or export an output file such as pdf, docx, txt, md, or tex."
+  }
+]

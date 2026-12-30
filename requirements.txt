@@ -1,0 +1,22 @@
+# D.O.G.S. Core Dependencies
+# (Headless core — no GUI, tray, email, or dotenv libraries required.)
+
+# Local GGUF LLM & embedding inference
+# Windows users: see README.md (Windows Troubleshooting) if llama.dll fails to load.
+llama-cpp-python
+
+# Document ingestion & PDF/DOCX export
+PyMuPDF
+python-docx
+# Use fpdf2 (not legacy 'fpdf') for modern layout/epw support
+fpdf2
+Pillow
+numpy
+
+# Local vector database (knowledgeDB, templateDB, latexDB)
+chromadb
+
+# Optional: Offline OCR fallback for scanned PDFs, images, and embedded DOCX images
+# Comment out if you only process digital text/PDF/DOCX files.
+# Note: Some rapidocr-onnxruntime builds require numpy<2.0.0.
+rapidocr-onnxruntime
