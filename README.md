@@ -64,7 +64,7 @@ Runtime directories (`chroma_data/`, `incoming_attachments/`, `outgoing_attachme
 ### 1. Create an Environment (Python 3.11+ recommended)
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Project-Prometheus-Framework/dogs.git
 cd dogs
 
 # Using Conda:
