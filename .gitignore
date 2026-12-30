@@ -1,0 +1,26 @@
+# Local model weights (never commit .gguf / .bin binaries)
+models/*
+!models/.gitkeep
+
+# Runtime-generated tool data & vector databases
+chroma_data/
+incoming_attachments/
+outgoing_attachments/
+
+# Local secrets / env files
+.env
+.env.*
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.log
+
+# OS & IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
